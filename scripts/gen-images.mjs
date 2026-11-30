@@ -448,6 +448,50 @@ const GUIDES = {
       data: { hook: "Fifteen clear days, then you marry.", roseWord: "marry." },
     },
   },
+  "getting-married-in-hong-kong-as-an-overseas-couple": {
+    steps: {
+      builder: stepsFlow,
+      data: {
+        title: "Notice from abroad, then the ceremony",
+        steps: [
+          { title: "Ask for the form", body: "Write or email the Marriage Registration and Records Office for the notice and the information sheet." },
+          { title: "Notarise and send", body: "Send the authenticated notice, the documents and the HK$305 fee. Do not send cash." },
+          { title: "Arrive, then marry", body: "Both of you attend. Marry within 3 months of the day the notice takes effect." },
+        ],
+      },
+    },
+    decision: {
+      builder: decisionFlow,
+      data: {
+        title: "Where do you give notice?",
+        root: {
+          q: "Do both of you live outside Hong Kong?",
+          yesLabel: "Yes",
+          noLabel: "No",
+          yes: { outcome: "Notice from abroad\nNotarise it, then post it or send it via a celebrant" },
+          no: { outcome: "Notice in Hong Kong\nOne of you attends, or you use a celebrant" },
+        },
+      },
+    },
+    checklist: {
+      builder: checklistCard,
+      data: {
+        title: "What to send with the notice",
+        items: [
+          { label: "Notice form and information sheet", qualifier: "from the records office" },
+          { label: "Notarised signature on the notice", qualifier: "party giving notice" },
+          { label: "Hong Kong identity card or valid travel document", qualifier: "photocopy, both parties" },
+          { label: "HK$305 in Hong Kong currency", qualifier: "no cash" },
+          { label: "Originals after you arrive", qualifier: "both of you" },
+          { label: "Consent, divorce or death papers", qualifier: "if they apply" },
+        ],
+      },
+    },
+    social: {
+      builder: social,
+      data: { hook: "Give notice before you fly.", roseWord: "before" },
+    },
+  },
 };
 
 // ---------------------------------------------------------------------------
