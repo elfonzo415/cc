@@ -573,14 +573,14 @@ const GUIDES = {
           {
             heading: "Then one ceremony fee, pick a route",
             items: [
-              { label: "Marriage Registry, weekday or Saturday morning", amount: "HK$715" },
-              { label: "Marriage Registry, Saturday afternoon or Sunday", amount: "HK$1,935" },
+              { label: "Marriage Registry, weekday or Saturday morning", note: "Normal office hours, except a public holiday", amount: "HK$715" },
+              { label: "Marriage Registry, Saturday afternoon or Sunday", note: "Saturday afternoon: not a public holiday, City Hall only", amount: "HK$1,935" },
               { label: "Licensed place of worship", note: "set by the church or body, no government ceremony fee", amount: "varies" },
               { label: "Civil celebrant, anywhere else in Hong Kong", note: "no fee fixed by law, agreed privately with the celebrant", amount: "varies" },
             ],
           },
         ],
-        footnote: "Government fees per the Immigration Department fee leaflet, correct as at September 2026.",
+        footnote: "Fees from the Immigration Department fee tables, 8 April 2026.",
       },
     },
     compare: {
@@ -604,9 +604,10 @@ const GUIDES = {
         title: "Paper costs after the wedding",
         items: [
           { label: "Certified copy of the marriage certificate", qualifier: "HK$280 per copy" },
-          { label: "Search of the marriage records", qualifier: "HK$140 per search" },
-          { label: "Apostille from the High Court", qualifier: "HK$125 per document" },
-          { label: "Certified translation, if a foreign authority needs one", qualifier: "set by the translator" },
+          { label: "Search for a specified entry", qualifier: "HK$140" },
+          { label: "General search, entry not specified", qualifier: "HK$680" },
+          { label: "Apostille from the High Court", qualifier: "HK$125 per application" },
+          { label: "Certified translation, if needed abroad", qualifier: "set by the translator" },
         ],
       },
     },
