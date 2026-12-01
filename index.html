@@ -187,6 +187,8 @@
   .price-card .amt{font-family:"Bricolage Grotesque";font-weight:700;font-size:clamp(38px,9vw,60px);line-height:1}
   .price-card .sub{color:#cfe0da;margin-top:6px;font-size:16px}
   .price-card .cta{margin-top:26px}
+  .price-card .btn-light{background:var(--cream);color:var(--jade)}
+  .price-card .btn-light:hover{transform:translateY(-2px)}
   .incl{list-style:none}
   .incl li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
   .incl li:last-child{border-bottom:none}
@@ -261,6 +263,22 @@
   .cform .two .row{flex:1}
   @media(max-width:600px){.cform{padding:26px 20px}.cform .two,.cform .three{flex-direction:column;gap:0}}
   .cform button{width:100%;justify-content:center;font-size:16px}
+  .cform select{width:100%;font:inherit;font-size:15px;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--cream);color:var(--ink);appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%232E5A4E' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+  .cform select:focus{outline:none;border-color:var(--jade)}
+  .cform fieldset{border:0;padding:0;margin:0 0 16px;min-width:0}
+  .cform legend{font-size:14px;font-weight:600;margin-bottom:8px;color:var(--ink);padding:0}
+  .cform .opt{font-weight:400;color:var(--muted)}
+  .cform .fhead{font-size:14px;color:var(--muted);margin:0 0 18px;text-align:center}
+  .cform .pills{display:flex;flex-wrap:wrap;gap:8px}
+  .cform .pills.stack{flex-direction:column}
+  .cform .pills label{display:flex;align-items:center;gap:8px;margin:0;font-weight:500;font-size:14px;padding:9px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--cream);cursor:pointer}
+  .cform .pills label:has(input:checked){border-color:var(--jade);background:#eef4f1}
+  .cform .pills input,.cform .tick input{width:16px;height:16px;padding:0;border:0;accent-color:var(--jade);margin:0;flex:none}
+  .cform .tick{display:flex;align-items:center;gap:8px;font-weight:500;font-size:14px;margin:8px 0 0;cursor:pointer}
+  .cform .hint{font-size:13px;color:var(--muted);margin:8px 0 0;line-height:1.5}
+  .final .cform p{max-width:none}
+  #enquiry-form{scroll-margin-top:96px}
+  .cform .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
   .cform .note{font-size:13px;color:var(--muted);margin-top:10px;text-align:center}
   .cform [data-fs-error]{display:block;color:#b3392f;font-size:13px;margin-top:5px}
   .cform [data-fs-error]:empty{display:none}
@@ -531,7 +549,7 @@
     <div class="price-card">
       <div class="amt">HK$3,800</div>
       <div class="sub">all-inclusive</div>
-      <a class="btn btn-wa cta" href="https://wa.me/85260710266">Check your date</a>
+      <a class="btn btn-light cta" href="#enquiry-form">Check your date</a>
     </div>
     <div>
       <p class="kicker">Simple pricing</p>
@@ -542,6 +560,7 @@
         <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#C7726A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Marriage certificate issued on the day</span></li>
       </ul>
       <p class="price-note">Overseas, evening and custom ceremonies quoted on request.</p>
+      <p class="price-note">Already booked on your date? I can arrange another appointed civil celebrant from my partner network at the same price. You'll know exactly who before you book.</p>
     </div>
   </div>
 </section>
@@ -583,6 +602,7 @@
       <details><summary>Can you marry us at our own venue?</summary><p>Yes. I officiate anywhere in Hong Kong, at a hotel, club, garden, rooftop or your home, on any day and at a time that suits you.</p></details>
       <details><summary>Which languages can the ceremony be in?</summary><p>English, Cantonese or Mandarin, or a blend, so every family member can follow along.</p></details>
       <details><summary>We're not in Hong Kong yet. Can you still help?</summary><p>Yes. Overseas and expat couples are very welcome. I handle the notice, timing and paperwork so you arrive to a ceremony rather than a to-do list.</p></details>
+      <details><summary>What if you are not available on our date?</summary><p>If I'm already booked, I can arrange another appointed Civil Celebrant of Marriages from my partner network, at the same HK$3,800. I'll tell you who they are and give you their details so you can check them on the government's public list of civil celebrants. Nothing is confirmed until you agree in writing, and your marriage certificate will show the name of the celebrant who actually marries you.</p></details>
       <details><summary>What does the price include?</summary><p>HK$3,800 covers the ceremony, filing your Notice of Intended Marriage and the marriage certificate issued on the day. Overseas, evening and custom ceremonies are quoted on request.</p></details>
     </div>
   </div>
@@ -604,7 +624,7 @@
   <div class="wrap">
     <p class="kicker">Get in touch</p>
     <h2 class="h2">Let's plan your day</h2>
-    <p>Send me your date and where you'd like to marry.</p>
+    <p>Tell me your date and where you'd like to marry. The form below takes about a minute, or message me on WhatsApp if you prefer.</p>
     <p class="reply">I reply within one working day.</p>
     <div class="actions">
       <a class="btn btn-wa" href="https://wa.me/85260710266">Message on WhatsApp</a>
@@ -613,37 +633,126 @@
 
     <div data-fs-success></div>
     <form class="cform" id="enquiry-form">
+      <input type="hidden" name="_subject" value="New ceremony enquiry">
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="fhead">About a minute to fill in. The more you tell me, the more useful my first reply.</p>
+      <div class="row">
+        <label for="cf-name">Your names</label>
+        <input id="cf-name" name="name" type="text" placeholder="e.g. Alex Chan and Sam Lee" autocomplete="name" data-fs-field required>
+        <span data-fs-error="name"></span>
+      </div>
       <div class="two">
         <div class="row">
-          <label for="cf-name">Name</label>
-          <input id="cf-name" name="name" type="text" data-fs-field required>
-          <span data-fs-error="name"></span>
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" data-fs-field required>
+          <span data-fs-error="email"></span>
         </div>
         <div class="row">
-          <label for="cf-email">Email</label>
-          <input id="cf-email" name="email" type="email" data-fs-field required>
-          <span data-fs-error="email"></span>
+          <label for="cf-phone">WhatsApp number <span class="opt">(optional)</span></label>
+          <input id="cf-phone" name="whatsapp" type="tel" placeholder="+852" autocomplete="tel" data-fs-field>
+          <span data-fs-error="whatsapp"></span>
         </div>
       </div>
       <div class="two">
         <div class="row">
-          <label for="cf-phone">Phone / WhatsApp</label>
-          <input id="cf-phone" name="phone" type="tel" data-fs-field>
-          <span data-fs-error="phone"></span>
+          <label for="cf-date">Preferred wedding date</label>
+          <input id="cf-date" name="wedding_date" type="date" data-fs-field>
+          <label class="tick"><input type="checkbox" name="date_flexible" value="Yes, flexible"> Our date is flexible</label>
+          <span data-fs-error="wedding_date"></span>
         </div>
         <div class="row">
-          <label for="cf-date">Wedding date</label>
-          <input id="cf-date" name="wedding_date" type="date" data-fs-field>
-          <span data-fs-error="wedding_date"></span>
+          <label for="cf-guests">Number of guests</label>
+          <select id="cf-guests" name="guests" data-fs-field required>
+            <option value="" disabled selected>Choose one</option>
+            <option>Just us and two witnesses</option>
+            <option>Under 20</option>
+            <option>20 to 50</option>
+            <option>50 to 100</option>
+            <option>Over 100</option>
+            <option>Not sure yet</option>
+          </select>
+          <span data-fs-error="guests"></span>
+        </div>
+      </div>
+      <div class="two">
+        <div class="row">
+          <label for="cf-venue">Ceremony location</label>
+          <select id="cf-venue" name="location" data-fs-field required>
+            <option value="" disabled selected>Choose one</option>
+            <option>Our own venue or home</option>
+            <option>Government park or beach</option>
+            <option>Hotel or restaurant</option>
+            <option>Not sure yet</option>
+          </select>
+          <span data-fs-error="location"></span>
+        </div>
+        <div class="row">
+          <label for="cf-lang">Ceremony language</label>
+          <select id="cf-lang" name="language" data-fs-field required>
+            <option value="" disabled selected>Choose one</option>
+            <option>English</option>
+            <option>Cantonese</option>
+            <option>Mandarin</option>
+            <option>Bilingual</option>
+          </select>
+          <span data-fs-error="language"></span>
         </div>
       </div>
       <div class="row">
-        <label for="cf-msg">Message</label>
-        <textarea id="cf-msg" name="message" placeholder="Tell me a little about your plans" data-fs-field></textarea>
+        <label for="cf-res">Where do you each live?</label>
+        <select id="cf-res" name="residency" data-fs-field required>
+          <option value="" disabled selected>Choose one</option>
+          <option>We both live in Hong Kong</option>
+          <option>One of us lives in Hong Kong, one overseas</option>
+          <option>We are both flying in from overseas</option>
+        </select>
+        <span data-fs-error="residency"></span>
+      </div>
+      <fieldset class="row">
+        <legend>Have you filed your Notice of Intended Marriage yet?</legend>
+        <div class="pills">
+          <label><input type="radio" name="notice_filed" value="Yes" required> Yes</label>
+          <label><input type="radio" name="notice_filed" value="No"> Not yet</label>
+          <label><input type="radio" name="notice_filed" value="What is that?"> What's that?</label>
+        </div>
+        <span data-fs-error="notice_filed"></span>
+      </fieldset>
+      <fieldset class="row">
+        <legend>Has either of you been married before, or is either of you under 21?</legend>
+        <div class="pills">
+          <label><input type="radio" name="extra_paperwork" value="No" required> No</label>
+          <label><input type="radio" name="extra_paperwork" value="Married before"> Married before</label>
+          <label><input type="radio" name="extra_paperwork" value="Under 21"> Under 21</label>
+          <label><input type="radio" name="extra_paperwork" value="Both"> Both</label>
+        </div>
+        <p class="hint">This only means a little extra paperwork. I'll tell you exactly what to bring.</p>
+      </fieldset>
+      <fieldset class="row">
+        <legend>If I'm not available on your date</legend>
+        <div class="pills stack">
+          <label><input type="radio" name="partner_celebrant" value="Open to a partner celebrant" required> I'm happy to hear about a partner celebrant</label>
+          <label><input type="radio" name="partner_celebrant" value="Nikki only"> Only Nikki, we'll move our date if needed</label>
+        </div>
+        <p class="hint wide">If I'm already booked, I can arrange another appointed civil celebrant from my partner network, at the same HK$3,800. I'll tell you who they are and their appointment details before you book, and nothing is confirmed without your written OK.</p>
+      </fieldset>
+      <div class="row">
+        <label for="cf-src">How did you hear about us? <span class="opt">(optional)</span></label>
+        <select id="cf-src" name="source" data-fs-field>
+          <option value="" selected>Choose one</option>
+          <option>Google search</option>
+          <option>Instagram or Facebook</option>
+          <option>Friend or family</option>
+          <option>Venue or wedding planner</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="row">
+        <label for="cf-msg">Anything else I should know? <span class="opt">(optional)</span></label>
+        <textarea id="cf-msg" name="message" placeholder="Time of day, a theme, a reading you love, questions" data-fs-field></textarea>
         <span data-fs-error="message"></span>
       </div>
       <button class="btn btn-jade" type="submit" data-fs-submit-btn>Send enquiry</button>
-      <p class="note">Goes straight to hi@civilcelebranthk.com</p>
+      <p class="note">Goes straight to hi@civilcelebranthk.com. I reply within one working day.</p>
     </form>
   </div>
 </section>
