@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600&display=swap');
+/* PRODUCTION: replace the @import above with local @font-face rules, see
+   IMAGE-SYSTEM.md section 4. Edge falls back to Segoe UI without it. */
+:root{
+  --jade:#2E5A4E; --jade-2:#3F776A; --jade-dark:#244A40;
+  --cream:#F6F2E9; --cream-2:#EFE9DB;
+  --rose:#C7726A; --rose-soft:#F3D8D2; --gold:#E8C48A;
+  --ink:#1E1A16; --muted:#6d6459; --line:#E1D8C6;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:442px;overflow:hidden;background:var(--cream);
+  font-family:'Hanken Grotesk',sans-serif;color:var(--ink)}
+.title-font{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-.015em;line-height:1.04}
+
+</style>
+</head>
+<body>
+
+  <svg width="1200" height="442" viewBox="0 0 1200 442">
+    <text x="90" y="60" class="title-font" font-size="34" font-weight="700" fill="#244A40">What the flat HK$3,800 fee covers</text>
+    
+      <rect x="90" y="150" width="78.86842105263158" height="120" fill="#2E5A4E" />
+      <text x="130.93421052631578" y="132" text-anchor="middle" class="title-font" font-size="21" font-weight="700" fill="#1E1A16">HK$305</text>
+      <rect x="171.86842105263156" y="150" width="935.1315789473684" height="120" fill="#F3D8D2" />
+      <text x="640.9342105263158" y="221" text-anchor="middle" class="title-font" font-size="30" font-weight="700" fill="#1E1A16">HK$3,495</text>
+    
+      <rect x="90" y="306" width="28" height="28" rx="6" fill="#2E5A4E" stroke="#E1D8C6" stroke-width="1" />
+      <text x="134" y="328" font-size="22" fill="#1E1A16">Notice of Intended Marriage fee, paid to the Registrar</text>
+      <rect x="90" y="352" width="28" height="28" rx="6" fill="#F3D8D2" stroke="#E1D8C6" stroke-width="1" />
+      <text x="134" y="374" font-size="22" fill="#1E1A16">Celebrant's fee: ceremony and same-day certificate</text>
+    <text x="90" y="424" font-size="19" fill="#6d6459">HK$305 is the only amount fixed by law. The rest is agreed between us, in writing, before the day.</text>
+  </svg>
+</body>
+</html>
